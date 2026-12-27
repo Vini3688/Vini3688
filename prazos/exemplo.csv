@@ -1,0 +1,6 @@
+cliente,tarefa,vencimento,status
+Cliente A,Conferir documentos,2026-12-03,aberta
+Cliente B,Confirmar recebimento,2026-12-01,aberta
+Cliente C,Revisar cadastro,2026-12-02,aberta
+Cliente D,Enviar relatório,2026-12-01,concluída
+Cliente E,Agendar retorno,2026-12-09,aberta
