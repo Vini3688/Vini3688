@@ -10,7 +10,17 @@ Essas perguntas orientam meu trabalho com equipes e pequenos negócios. Sou fund
 
 ## Projetos em destaque
 
-### 01 / Quanto produzir em uma confeitaria artesanal?
+### 01 / Quando começar a agir para evitar perdas por vencimento?
+
+**Varejo supermercadista · Prevenção de perdas · Dezembro de 2026**
+
+No meu primeiro projeto no varejo supermercadista, propus comparar duas rotinas de acompanhamento de lotes, uma iniciada **60 dias** antes do vencimento e outra **45 dias** antes. A pergunta é se os 15 dias extras ajudam a reduzir o descarte e quanto trabalho exigem da equipe.
+
+Preparei um plano de teste por seção, critérios de auditoria e indicadores para a revisão mensal da gerência. A proposta ainda não tem resultados medidos.
+
+[Conhecer a proposta e o modelo de acompanhamento](https://github.com/Vini3688/Vini3688/tree/main/varejo)
+
+### 02 / Quanto produzir em uma confeitaria artesanal?
 
 **Engenharia de Produção · Extensão II · Anhanguera · 2026**
 
@@ -25,7 +35,7 @@ Para os cinco produtos, o plano prevê **40 unidades no primeiro sábado e 25 no
 
 [Ver o plano e simular a produção](https://github.com/Vini3688/Vini3688/tree/main/producao)
 
-### 02 / O que precisa de atenção nesta semana?
+### 03 / O que precisa de atenção nesta semana?
 
 **Engenharia de Produção · Extensão I · Anhanguera · 2026**
 
@@ -35,7 +45,7 @@ Construímos uma planilha que calcula os dias até cada vencimento e contabiliza
 
 [Ver o fluxo de trabalho e testar a fila de prioridades](https://github.com/Vini3688/Vini3688/tree/main/prazos)
 
-### 03 / Como as pessoas avaliam o treinamento e os processos no trabalho?
+### 04 / Como as pessoas avaliam o treinamento e os processos no trabalho?
 
 **MBA em Gestão de Negócios · USP/ESALQ · TCC · 2025**
 
