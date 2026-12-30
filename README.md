@@ -2,7 +2,7 @@
 
 **Gestão de operações · Engenharia de Produção · Estratégia comercial**
 
-[LinkedIn](https://www.linkedin.com/in/viniciusrsantana/) · [Currículo Lattes](https://lattes.cnpq.br/4541797810936567) · [3S Gestão](https://3sgestao.site/) · São Vicente, SP
+**[Portfólio no Notion](https://moored-detective-d58.notion.site/Vin-cius-Rodrigues-de-Santana-Portf-lio-de-opera-es-e-processos-446acec33c538117a6b3ef5c190b7b5e)** · [LinkedIn](https://www.linkedin.com/in/viniciusrsantana/) · [Currículo Lattes](https://lattes.cnpq.br/4541797810936567) · [3S Gestão](https://3sgestao.site/) · São Vicente, SP
 
 Quanto produzir no sábado? Qual cliente precisa de retorno hoje? Como saber se alguém está preparado para assumir uma função?
 
